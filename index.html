@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao">
+            <h2>Sobre mim</h2>
+            <div class="conteudo">
+                <p>Olá! Meu nome é <strong>João Pedro</strong>. Sou um profissional apaixonado por tecnologia, focado em criar soluções criativas e eficientes.</p>
+                <p>Nas horas vagas, meus hobbies incluem leitura e jogos.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="formacao" class="secao">
+            <h2>Formação</h2>
+            <div class="conteudo">
+                <ul>
+                    <li><strong>Ensino Superior:</strong> Análise e Desenvolvimento de Sistemas - Uninter (Conclusão: 2028)</li>
+                    <li><strong>Idiomas:</strong> Português (Nativo), Inglês (Intermediário)</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="portfolio" class="secao">
+            <h2>Portfólio</h2>
+            <div class="conteudo portfolio-grid">
+                <div class="cartao-projeto">
+                    <h3>Projeto 1: Cofrinho</h3>
+                    <p>Um cofre que converte diferentes moedas para real. Feito utilizando Java</p>
+                    <a href="https://github.com/joaopedroq1/Cofrinho" target="_blank">Acessar projeto</a>
+                    </div>
+                </div>
+
+        </section>
+
+        <hr>
+
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+            <div class="conteudo">
+                <form id="formulario-contato">
+                    <div class="grupo-input">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                    </div>
+                    
+                    <div class="grupo-input">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+                    </div>
+                    
+                    <div class="grupo-input">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    <p id="status-mensagem"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 João Pedro. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
